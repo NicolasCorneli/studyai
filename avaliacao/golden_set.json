@@ -1,0 +1,42 @@
+[
+  {
+    "pergunta": "O que é uma função afim e quais são seus coeficientes?",
+    "resposta_esperada": "A função afim é definida por f(x) = ax + b, onde 'a' é o coeficiente angular (determina se a função é crescente ou decrescente) e 'b' é o coeficiente linear (ponto onde o gráfico corta o eixo y). Se a > 0 a função é crescente; se a < 0 é decrescente."
+  },
+  {
+    "pergunta": "Como encontrar os zeros de uma função quadrática?",
+    "resposta_esperada": "Os zeros da função quadrática f(x) = ax² + bx + c são encontrados pela fórmula de Bhaskara: x = (-b ± √Δ) / 2a, onde Δ = b² - 4ac. Se Δ > 0 há dois zeros reais distintos; se Δ = 0 há um zero real (raiz dupla); se Δ < 0 não há zeros reais."
+  },
+  {
+    "pergunta": "O que é a forma canônica da função quadrática e para que serve?",
+    "resposta_esperada": "A forma canônica da função quadrática é f(x) = a(x - xv)² + yv, onde (xv, yv) é o vértice da parábola. Ela é útil porque permite identificar diretamente o ponto de máximo ou mínimo da função, que é justamente o vértice."
+  },
+  {
+    "pergunta": "Como determinar se a parábola de uma função quadrática tem concavidade para cima ou para baixo?",
+    "resposta_esperada": "A concavidade da parábola é determinada pelo coeficiente 'a' da função quadrática f(x) = ax² + bx + c. Se a > 0, a parábola tem concavidade voltada para cima (abre para cima) e o vértice é ponto de mínimo. Se a < 0, a concavidade é para baixo (abre para baixo) e o vértice é ponto de máximo."
+  },
+  {
+    "pergunta": "O que é função modular e como ela é definida?",
+    "resposta_esperada": "A função modular é definida com base no valor absoluto: f(x) = |x|, que retorna x se x ≥ 0, e -x se x < 0. Seu gráfico tem formato de 'V'. Em geral, a função modular f(x) = |ax + b| pode ser reescrita como um sistema com dois casos dependendo do sinal da expressão interna."
+  },
+  {
+    "pergunta": "Quais são os conjuntos numéricos apresentados no livro e como eles se relacionam?",
+    "resposta_esperada": "Os conjuntos numéricos abordados são: Naturais (N), Inteiros (Z), Racionais (Q), Irracionais e Reais (R). Eles formam uma hierarquia de inclusão: N ⊂ Z ⊂ Q ⊂ R. Os irracionais são números que não podem ser expressos como fração, como √2 e π, e junto com os racionais formam os reais."
+  },
+  {
+    "pergunta": "O que é o método de Gauss-Jordan para resolver sistemas lineares?",
+    "resposta_esperada": "O método de Gauss-Jordan resolve sistemas lineares por meio de operações em linhas da matriz aumentada, buscando transformá-la na forma escalonada reduzida. As operações permitidas são: trocar linhas, multiplicar uma linha por constante não nula, e substituir uma linha pela combinação linear dela com outra. Ao final, as soluções podem ser lidas diretamente da matriz."
+  },
+  {
+    "pergunta": "Quais são as propriedades básicas dos determinantes?",
+    "resposta_esperada": "As principais propriedades dos determinantes incluem: o determinante de A é igual ao de sua transposta; se há linha ou coluna de zeros, o determinante é zero; se há duas linhas ou colunas iguais, o determinante é zero; se a matriz é triangular, o determinante é o produto dos elementos da diagonal; trocar duas linhas muda o sinal do determinante; e o determinante do produto de matrizes é o produto dos determinantes."
+  },
+  {
+    "pergunta": "Como calcular o determinante de uma matriz 3x3 pelo método de Sarrus?",
+    "resposta_esperada": "No método de Sarrus, repetem-se as duas primeiras colunas ao lado da matriz. Em seguida, somam-se os produtos das diagonais da esquerda para direita e subtraem-se os produtos das diagonais da direita para esquerda. A fórmula resulta em: Det(A) = a11a22a33 + a21a32a13 + a31a12a23 - a21a12a33 - a31a22a13 - a11a32a23."
+  },
+  {
+    "pergunta": "O que é um sistema de equações lineares homogêneo?",
+    "resposta_esperada": "Um sistema de equações lineares é chamado de homogêneo quando todos os termos independentes (lado direito das equações) são iguais a zero. Esse tipo de sistema sempre possui pelo menos uma solução: a solução trivial ou nula, onde todas as incógnitas valem zero. Qualquer outra solução é chamada de não trivial."
+  }
+]
